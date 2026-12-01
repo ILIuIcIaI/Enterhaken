@@ -1,4 +1,4 @@
-![Enterhaken: sitting on a rooftop edge high above the city](docs/banner.jpg)
+![Enterhaken: sitting on a rooftop edge above a neon-lit skyline at sunset](docs/banner.jpg)
 
 # Enterhaken
 
