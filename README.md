@@ -1,6 +1,6 @@
-![Enterharken: sitting on a rooftop edge high above the city](docs/banner.jpg)
+![Enterhaken: sitting on a rooftop edge high above the city](docs/banner.jpg)
 
-# Enterharken
+# Enterhaken
 
 Third-person prototype: swing, glide, wall-run, grind and surf with two grappling hooks through a dense, procedurally
 generated, dystopian high-rise city on an island – at any time of day, in sun or rain, in a cel-shaded anime look or

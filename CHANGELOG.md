@@ -417,14 +417,14 @@ First playable prototype: a sandbox without levels or goals for testing swinging
 - **HUD and tools:** crosshair with range indicator, speed, height, gas and state; tuning menu (G),
   slow motion (T), screenshot (P); start script with a local PowerShell server.
 
-[0.8.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.8.0
-[0.7.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.7.0
-[0.6.1]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.6.1
-[0.6.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.6.0
-[0.5.2]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.5.2
-[0.5.1]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.5.1
-[0.5.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.5.0
-[0.4.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.4.0
-[0.3.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.3.0
-[0.2.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.2.0
-[0.1.0]: https://github.com/ILIuIcIaI/Enterharken/releases/tag/v0.1.0
+[0.8.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.8.0
+[0.7.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.7.0
+[0.6.1]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.6.1
+[0.6.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.6.0
+[0.5.2]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.5.2
+[0.5.1]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.5.1
+[0.5.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.5.0
+[0.4.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.4.0
+[0.3.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.3.0
+[0.2.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.2.0
+[0.1.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.1.0
