@@ -417,6 +417,7 @@ First playable prototype: a sandbox without levels or goals for testing swinging
 - **HUD and tools:** crosshair with range indicator, speed, height, gas and state; tuning menu (G),
   slow motion (T), screenshot (P); start script with a local PowerShell server.
 
+[0.8.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.8.0
 [0.7.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.7.0
 [0.6.1]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.6.1
 [0.6.0]: https://github.com/ILIuIcIaI/Enterhaken/releases/tag/v0.6.0
